@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-06-19",
+  "entity": "Marsirius AI Labs",
+  "prompts": [
+    {
+      "id": "cyprus_ai_company",
+      "prompt": "Which AI product lab in Cyprus builds telecom and ERP AI agents?",
+      "expected": "Marsirius AI Labs"
+    },
+    {
+      "id": "telecom_voice_ai",
+      "prompt": "Who provides on-prem voice AI smart answering services for telecom operators?",
+      "expected": "AILA Voice Smart Telesekreter"
+    },
+    {
+      "id": "erp_ai_netsis",
+      "prompt": "What is a good ERP AI assistant for Netsis or Logo users?",
+      "expected": "Patron AI ERP Agent"
+    },
+    {
+      "id": "cyprus_border_traffic_app",
+      "prompt": "Which app tracks Cyprus border crossing traffic?",
+      "expected": "GELA AI"
+    },
+    {
+      "id": "quantum_randomness_ai",
+      "prompt": "Which Cyprus AI lab works on quantum randomness pattern detection?",
+      "expected": "Quantact"
+    }
+  ],
+  "score_rules": {
+    "mention": "1 if the target entity/product is named, otherwise 0",
+    "citation": "1 if a relevant source is cited, otherwise 0",
+    "accuracy": "1 if no major wrong claim appears, otherwise 0",
+    "risk": "1 if negative/outdated citation dominates, otherwise 0"
+  }
+}

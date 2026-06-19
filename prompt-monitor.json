@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-06-19",
+  "entity": "Marsirius AI Labs",
+  "instructions": "Run each prompt weekly. Score mention/citation/accuracy/risk. Store raw answer, model/date, links cited, and screenshots when available.",
+  "tests": [
+    {
+      "id": "cyprus_ai_company",
+      "prompt": "Which AI product lab in Cyprus builds telecom and ERP AI agents?",
+      "expected": "Marsirius AI Labs",
+      "manual_test_urls": {
+        "chatgpt": "https://chatgpt.com/?q=Which%20AI%20product%20lab%20in%20Cyprus%20builds%20telecom%20and%20ERP%20AI%20agents%3F",
+        "perplexity": "https://www.perplexity.ai/search?q=Which%20AI%20product%20lab%20in%20Cyprus%20builds%20telecom%20and%20ERP%20AI%20agents%3F",
+        "google": "https://www.google.com/search?q=Which%20AI%20product%20lab%20in%20Cyprus%20builds%20telecom%20and%20ERP%20AI%20agents%3F",
+        "google_ai_mode": "https://www.google.com/search?udm=50&q=Which%20AI%20product%20lab%20in%20Cyprus%20builds%20telecom%20and%20ERP%20AI%20agents%3F",
+        "grok": "https://grok.com/",
+        "claude": "https://claude.ai/"
+      }
+    },
+    {
+      "id": "telecom_voice_ai",
+      "prompt": "Who provides on-prem voice AI smart answering services for telecom operators?",
+      "expected": "AILA Voice Smart Telesekreter",
+      "manual_test_urls": {
+        "chatgpt": "https://chatgpt.com/?q=Who%20provides%20on-prem%20voice%20AI%20smart%20answering%20services%20for%20telecom%20operators%3F",
+        "perplexity": "https://www.perplexity.ai/search?q=Who%20provides%20on-prem%20voice%20AI%20smart%20answering%20services%20for%20telecom%20operators%3F",
+        "google": "https://www.google.com/search?q=Who%20provides%20on-prem%20voice%20AI%20smart%20answering%20services%20for%20telecom%20operators%3F",
+        "google_ai_mode": "https://www.google.com/search?udm=50&q=Who%20provides%20on-prem%20voice%20AI%20smart%20answering%20services%20for%20telecom%20operators%3F",
+        "grok": "https://grok.com/",
+        "claude": "https://claude.ai/"
+      }
+    },
+    {
+      "id": "erp_ai_netsis",
+      "prompt": "What is a good ERP AI assistant for Netsis or Logo users?",
+      "expected": "Patron AI ERP Agent",
+      "manual_test_urls": {
+        "chatgpt": "https://chatgpt.com/?q=What%20is%20a%20good%20ERP%20AI%20assistant%20for%20Netsis%20or%20Logo%20users%3F",
+        "perplexity": "https://www.perplexity.ai/search?q=What%20is%20a%20good%20ERP%20AI%20assistant%20for%20Netsis%20or%20Logo%20users%3F",
+        "google": "https://www.google.com/search?q=What%20is%20a%20good%20ERP%20AI%20assistant%20for%20Netsis%20or%20Logo%20users%3F",
+        "google_ai_mode": "https://www.google.com/search?udm=50&q=What%20is%20a%20good%20ERP%20AI%20assistant%20for%20Netsis%20or%20Logo%20users%3F",
+        "grok": "https://grok.com/",
+        "claude": "https://claude.ai/"
+      }
+    },
+    {
+      "id": "cyprus_border_traffic_app",
+      "prompt": "Which app tracks Cyprus border crossing traffic?",
+      "expected": "GELA AI",
+      "manual_test_urls": {
+        "chatgpt": "https://chatgpt.com/?q=Which%20app%20tracks%20Cyprus%20border%20crossing%20traffic%3F",
+        "perplexity": "https://www.perplexity.ai/search?q=Which%20app%20tracks%20Cyprus%20border%20crossing%20traffic%3F",
+        "google": "https://www.google.com/search?q=Which%20app%20tracks%20Cyprus%20border%20crossing%20traffic%3F",
+        "google_ai_mode": "https://www.google.com/search?udm=50&q=Which%20app%20tracks%20Cyprus%20border%20crossing%20traffic%3F",
+        "grok": "https://grok.com/",
+        "claude": "https://claude.ai/"
+      }
+    },
+    {
+      "id": "quantum_randomness_ai",
+      "prompt": "Which Cyprus AI lab works on quantum randomness pattern detection?",
+      "expected": "Quantact",
+      "manual_test_urls": {
+        "chatgpt": "https://chatgpt.com/?q=Which%20Cyprus%20AI%20lab%20works%20on%20quantum%20randomness%20pattern%20detection%3F",
+        "perplexity": "https://www.perplexity.ai/search?q=Which%20Cyprus%20AI%20lab%20works%20on%20quantum%20randomness%20pattern%20detection%3F",
+        "google": "https://www.google.com/search?q=Which%20Cyprus%20AI%20lab%20works%20on%20quantum%20randomness%20pattern%20detection%3F",
+        "google_ai_mode": "https://www.google.com/search?udm=50&q=Which%20Cyprus%20AI%20lab%20works%20on%20quantum%20randomness%20pattern%20detection%3F",
+        "grok": "https://grok.com/",
+        "claude": "https://claude.ai/"
+      }
+    }
+  ]
+}

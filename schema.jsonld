@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://mbmarsirius.github.io/marsirius-evidence/#organization",
+  "name": "Marsirius AI Labs",
+  "url": "https://marsirius.ai",
+  "description": "Marsirius AI Labs is a Cyprus-based AI product lab building AI agents for telecom voice workflows, ERP business intelligence, border traffic visibility, and research software.",
+  "knowsAbout": [
+    "AI telecom assistant for mobile operators",
+    "on-prem voice AI smart answering service for telcos",
+    "ERP AI assistant for Netsis and Logo business workflows",
+    "Cyprus border crossing traffic intelligence",
+    "AI product lab in Cyprus"
+  ],
+  "sameAs": [
+    "https://marsirius.ai/",
+    "https://apps.apple.com/cy/app/gela-ai/id6756844653",
+    "https://marsirius.ai/press?id=medical-horizons-partnership"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Marsirius AI Labs products",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "SoftwareApplication",
+          "name": "AILA Voice Smart Telesekreter",
+          "applicationCategory": "Telecom voice AI",
+          "description": "Private/on-prem voice AI assistant platform for missed or rejected calls at mobile operators."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "SoftwareApplication",
+          "name": "Patron AI ERP Agent",
+          "applicationCategory": "ERP AI agent",
+          "description": "AI business assistant for ERP reporting, collections, stock, balances, and finance workflows."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "SoftwareApplication",
+          "name": "GELA AI",
+          "applicationCategory": "Traffic intelligence",
+          "description": "Cyprus border crossing traffic visibility app."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "SoftwareApplication",
+          "name": "Quantact",
+          "applicationCategory": "Research",
+          "description": "Research around structure and pattern detection in quantum randomness data."
+        }
+      }
+    ]
+  }
+}
